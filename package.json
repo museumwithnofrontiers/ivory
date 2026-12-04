@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@museumwnf/ivory-data": "^1.0.28",
-    "@museumwnf/viewer-core": "^2.25.0",
+    "@museumwnf/viewer-core": "^2.25.1",
     "@museumwnf/viewer-i18n": "^7.0.0",
     "@museumwnf/viewer-layout": "^3.81.0",
     "vue": "^3.5.46",
