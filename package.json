@@ -15,7 +15,7 @@
     "namespace": "ivory"
   },
   "dependencies": {
-    "@museumwnf/ivory-data": "^1.0.35",
+    "@museumwnf/ivory-data": "^1.0.36",
     "@museumwnf/viewer-core": "^4.0.0",
     "@museumwnf/viewer-i18n": "^7.2.1",
     "@museumwnf/viewer-layout": "^3.104.0",
